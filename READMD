@@ -1,0 +1,174 @@
+# TruthLens AI – Fake News Detection
+
+## Project Overview
+
+TruthLens AI is an AI-powered Fake News Detection web application that analyzes news text and predicts whether the given content is likely to be Fake News or Real News.
+
+The project uses Machine Learning and Natural Language Processing (NLP) techniques to classify news articles based on their textual patterns.
+
+## Objectives
+
+- Detect potentially fake news using Machine Learning.
+- Analyze news text using NLP techniques.
+- Display Fake News and Real News prediction scores.
+- Provide a simple, responsive web interface.
+- Make the application accessible through a Progressive Web App (PWA)-style experience.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Flask | Web Application Backend |
+| Pandas | Dataset Processing |
+| Scikit-learn | Machine Learning |
+| TF-IDF | Text Feature Extraction |
+| Logistic Regression | News Classification |
+| HTML | Webpage Structure |
+| CSS | User Interface Design |
+| JavaScript | Frontend Interaction |
+| PWA | Installable Web Experience |
+| GitHub | Version Control |
+| Render | Cloud Deployment |
+
+## Machine Learning Workflow
+
+1. Collect the Fake and Real News dataset.
+2. Load and preprocess the dataset.
+3. Clean news text using text-processing techniques.
+4. Convert text into numerical features using TF-IDF.
+5. Train the Logistic Regression classification model.
+6. Evaluate model performance.
+7. Save the trained model and vectorizer.
+8. Integrate the model with Flask.
+9. Display predictions through the web application.
+
+## Project Structure
+
+```text
+Fake-News-Detection/
+│
+├── dataset/
+│   ├── Fake.csv
+│   └── True.csv
+│
+├── model/
+│   ├── fake_news_model.pkl
+│   └── tfidf_vectorizer.pkl
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   ├── manifest.json
+│   ├── sw.js
+│   ├── icon.svg
+│   ├── icon-192.png
+│   └── icon-512.png
+│
+├── app.py
+├── train_model.py
+├── create_icons.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Fake-News-Detection
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the Virtual Environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Application
+
+```bash
+python app.py
+```
+
+### 6. Open in Browser
+
+```text
+http://127.0.0.1:5000
+```
+
+## Application Features
+
+- Fake News and Real News classification.
+- Text preprocessing and analysis.
+- TF-IDF feature extraction.
+- Logistic Regression prediction.
+- Fake and Real model scores.
+- Responsive web interface.
+- PWA manifest and service worker support.
+
+## Model Information
+
+**Algorithm:** Logistic Regression
+
+**Feature Extraction:** TF-IDF Vectorization
+
+**Dataset:** Fake and Real News Dataset
+
+**Classification Labels:**
+- 0 – Fake News
+- 1 – Real News
+
+The displayed scores are model estimates based on learned text patterns. They do not independently verify whether a news claim is factually true.
+
+## Deployment
+
+The application can be deployed using Render.
+
+**Build Command:**
+```bash
+pip install -r requirements.txt
+```
+
+**Start Command:**
+```bash
+gunicorn app:app
+```
+
+**Live Demo:** [Add your deployed Render URL here]
+
+## Future Enhancements
+
+- Improve model accuracy and generalization.
+- Integrate external fact-checking sources.
+- Support multiple languages.
+- Add explainable AI features.
+- Improve model evaluation using independent datasets.
+- Enhance mobile and offline app-shell experience.
+
+## Disclaimer
+
+TruthLens AI is an experimental machine-learning classification tool. Its predictions are not a guarantee of factual accuracy. Users should verify important information using reliable sources.
+
+## Author
+
+Developed as an AI/ML project for learning and practical demonstration.
